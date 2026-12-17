@@ -1,16 +1,23 @@
 # Clocore Punch — Brand Guidelines
 
+## Official Brand Name
+The official public-facing brand name is **Clocore Punch**. Always use the complete name "Clocore Punch" in website branding, page titles where appropriate, company introductions, marketing materials and brand references.
+
+Do not use "Clocore" alone as the product-site brand name, and do not shorten the brand to "Punch" in formal brand references. Clocore remains the parent brand identity; Punch identifies this specialist business line.
+
 ## Brand Architecture
 - Parent brand: Clocore
-- Business identity: Clocore Punch
-- Domain: punch.clocore.com
-- Use "Clocore" as the dominant parent-brand wordmark and "Punch" as the smaller category identifier.
+- Official website brand: **Clocore Punch**
+- Domain: https://punch.clocore.com/
+- Positioning: Paper Punches & Staplers Sourcing from China
+- Descriptor: A specialized sourcing partner for office punching and stapling tools.
 
 ## Logo Direction
-- Clocore wordmark retains the established red-to-orange gradient treatment.
-- "Punch" uses a professional deep blue, recommended starting color #174A9C.
-- Keep Punch visually secondary to Clocore.
-- Avoid generic hole-punch or stapler clipart in the logo.
+- The logo should read **Clocore Punch** as one combined brand lockup.
+- "Clocore" retains the established red-to-orange gradient treatment.
+- "Punch" uses professional deep blue, recommended starting color #174A9C.
+- Keep a clear visual hierarchy: Clocore may be visually dominant, but Punch must remain clearly legible as part of the complete brand name.
+- Do not present Punch as a detached mark or a separate company.
 - Do not redraw or approximate the parent Clocore wordmark when approved master artwork is available.
 - Produce horizontal, compact/mobile, transparent SVG/PNG and favicon variants from approved master artwork.
 
@@ -19,7 +26,7 @@
 - Punch deep blue: #174A9C.
 - Supporting text: charcoal/navy and neutral gray.
 - Background: white or very light neutral.
-- Accent line: warm orange only where it supports the parent brand.
+- Accent line: warm orange only where it supports the brand.
 
 ## Visual Style
 Professional international B2B office-tool specialist:
